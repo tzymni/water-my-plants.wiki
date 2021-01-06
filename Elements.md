@@ -11,7 +11,8 @@ https://www.ebay.com/itm/Raspberry-Pi-4-Model-B-with-2GB-RAM-2020-Model/33325468
 * **Electromagnetic valve** - valve to connect the hose with the source of the water and second house as an output to plants. It needs 12V to power it. In the project, I used an angle valve to make it easier to get water to the plants by means of gravity. I used a valve with a diameter of 3/4 ".
 eBay link: 
 https://cutt.ly/xjgiRTj
- ![zawor](https://user-images.githubusercontent.com/32240459/103774946-a829e380-502d-11eb-817c-45d78afb6bb9.png)
+
+![zawor](https://user-images.githubusercontent.com/32240459/103774946-a829e380-502d-11eb-817c-45d78afb6bb9.png)
 
 * **One channel relay module 5V** - relay for changing the output signal with the Raspberry Pi. 
 eBay link:
